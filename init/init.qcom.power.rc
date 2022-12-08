@@ -194,6 +194,12 @@ on enable-low-power
     write /proc/sys/vm/swappiness 100
     write /proc/sys/vm/watermark_scale_factor 1
 
+    # IRQ Tuning
+    # IRQ 7: msm_drm
+    # IRQ 191: kgsl_3d0_irq
+    write /proc/irq/7/smp_affinity_list 2
+    write /proc/irq/191/smp_affinity_list 1
+
     # Enable PowerHAL hint processing
     setprop vendor.powerhal.init 1
 
