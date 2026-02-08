@@ -6,5 +6,5 @@ allow keyhandler_app self:netlink_kobject_uevent_socket { read bind setopt creat
 
 allow keyhandler_app app_api_service:service_manager find;
 
-allow keyhandler_app system_app_data_file:dir create_dir_perms;
-allow keyhandler_app system_app_data_file:{ file lnk_file } create_file_perms;
+allow keyhandler_app app_data_file:dir create_dir_perms;
+allow keyhandler_app app_data_file:{ file lnk_file } create_file_perms;

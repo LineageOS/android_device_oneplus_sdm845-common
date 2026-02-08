@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="org.lineageos.pocketmode"
     android:versionCode="1"
     android:versionName="1.0"
-    android:sharedUserId="android.uid.system">
+    package="org.lineageos.pocketmode">
 
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
