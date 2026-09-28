@@ -65,6 +65,11 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('__aeabi_memcpy')
         .clear_symbol_version('__aeabi_memset')
         .clear_symbol_version('__gnu_Unwind_Find_exidx'),
+    'vendor/lib/libqcodec2_utils.so': blob_fixup()
+        .binary_regex_replace(b'\x00\xF2\xFF\x11', b'\x00\xF2\x1F\x01')
+        .binary_regex_replace(b'\x40\xF2\xFF\x12', b'\x40\xF2\x1F\x02')
+        .binary_regex_replace(b'\x00\xF2\xFF\x11', b'\x00\xF2\x7F\x01')
+        .binary_regex_replace(b'\x40\xF2\xFF\x12', b'\x40\xF2\x7F\x02'),
     'vendor/lib64/libdpps.so': blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     ('vendor/lib64/mediadrm/libwvdrmengine.so', 'vendor/lib64/libwvhidl.so'): blob_fixup()
