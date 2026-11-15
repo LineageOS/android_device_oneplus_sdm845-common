@@ -437,6 +437,7 @@ vendor/lib/hw/vulkan.adreno.so|3867df4357444122394a0f2dca8c06026aee7726
 vendor/lib64/hw/vulkan.adreno.so|975b742ff3557f87c28d89e9f4c84f8bdfba9166
 
 # GNSS
+vendor/app/CACertService/CACertService.apk
 vendor/bin/hw/android.hardware.gnss@2.1-service-qti
 vendor/bin/loc_launcher
 vendor/bin/lowi-server
