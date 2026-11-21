@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a4a1766_4776045b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-11-21T14:52:46Z",
+      "side": 1,
+      "message": "i wouldn\u0027t enable it, i had people complain about it on sm8150.",
+      "revId": "11696ddec930876fae4c35b4657697dae03950a1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
